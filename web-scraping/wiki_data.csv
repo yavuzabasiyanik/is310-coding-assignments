@@ -1,0 +1,13 @@
+class_name,word_count,unique_internal_links,url
+Barbarian,1272,184,https://bg3.wiki/wiki/Barbarian
+Bard,2046,227,https://bg3.wiki/wiki/Bard
+Cleric,2664,306,https://bg3.wiki/wiki/Cleric
+Druid,2566,268,https://bg3.wiki/wiki/Druid
+Fighter,1335,184,https://bg3.wiki/wiki/Fighter
+Monk,2424,204,https://bg3.wiki/wiki/Monk
+Paladin,2519,221,https://bg3.wiki/wiki/Paladin
+Ranger,2109,223,https://bg3.wiki/wiki/Ranger
+Rogue,1339,153,https://bg3.wiki/wiki/Rogue
+Sorcerer,2157,250,https://bg3.wiki/wiki/Sorcerer
+Warlock,2674,267,https://bg3.wiki/wiki/Warlock
+Wizard,2373,303,https://bg3.wiki/wiki/Wizard
